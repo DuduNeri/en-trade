@@ -16,6 +16,7 @@ import { UserRoles } from './../../../enums/user-roles.enum';
   tableName: 'users',
   timestamps: true,
 })
+
 export class User extends Model<User, UserCreationAttributes> {
   @PrimaryKey
   @Default(DataType.UUIDV4)

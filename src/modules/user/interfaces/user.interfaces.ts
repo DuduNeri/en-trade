@@ -12,5 +12,5 @@ export interface IUserResponse {
   name: string;
   email: string;
   avatar?: string;
-  role:string
+  role: string
 }

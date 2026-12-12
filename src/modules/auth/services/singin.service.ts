@@ -1,16 +1,15 @@
-import { Roles } from './../decorators/roles.decorator';
-import { JwtService } from '@nestjs/jwt';
 import { Injectable, UnauthorizedException } from '@nestjs/common';
+import { JwtService } from '@nestjs/jwt';
+import { User } from '../../user/entities/user.entity';
 import { UserService } from '../../user/user.service';
 import { SignInDto } from '../dtos/singin.dto';
-import { User } from '../../user/entities/user.entity';
 
 @Injectable()
 export class SignInService {
   constructor(
     private readonly userService: UserService,
     private readonly jwtService: JwtService,
-  ) {}
+  ) { }
 
   async signIn(
     data: SignInDto,

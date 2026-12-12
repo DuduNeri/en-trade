@@ -139,6 +139,9 @@ export class UserService {
     const formattedUsers = users.map(
       (user) => new UserResponseDto(user.toJSON()),
     );
+    if(users){
+
+    }
 
     return {
       data: formattedUsers,
